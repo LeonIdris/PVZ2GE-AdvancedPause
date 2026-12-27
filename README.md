@@ -1,30 +1,25 @@
-# PVZ2GE 高级暂停
+# 高级暂停
 
-在普通关卡按 **空格** 冻结战斗时间，暂停期间可以选卡、种植和铲除。再按一次空格，游戏按暂停前的倍速继续。
+为《植物大战僵尸 2：Gardendless》的普通关卡添加时间冻结功能。
 
-[**下载 AdvancedPause-1.1.0.zip**](https://github.com/LeonIdris/PVZ2GE-AdvancedPause/releases/download/v1.1.0/AdvancedPause-1.1.0.zip) · [所有版本](https://github.com/LeonIdris/PVZ2GE-AdvancedPause/releases)
+暂停期间可以自由选卡、种植和铲除植物，恢复游戏后继续以暂停前的倍速运行。
 
-## 安装
-
-已在 Windows 版 PvZ2 Gardendless 0.16.31 实测。需要 GP-Next 和 JS Modding。
-
-1. 下载上方的模组 ZIP，保留压缩格式。GitHub 自动生成的 Source code 压缩包不能直接导入。
-2. 在游戏中按 **F9** 打开 GP-Next，进入「设置 → 实验性功能 → JS Modding」，阅读风险提示后开启脚本。
-3. 在模组管理页导入 ZIP，启用「高级暂停 · 空格」，按提示重启游戏。
-4. 进入普通关卡，开战后按空格。僵尸应停止移动，原版暂停菜单保持关闭。
-
-## 按键
+## 按键说明
 
 | 按键 | 功能 |
-| --- | --- |
-| 空格 | 冻结战斗或恢复原倍速 |
+|---|---|
+| 空格 | 冻结或恢复战斗 |
 | Esc | 打开或关闭原版暂停菜单 |
-| F5 | 沙盒原版时间冻结键（默认设置） |
+| F5 | 沙盒原版时间冻结功能 |
 
-v1.1.0 已移除 F8 绑定。沙盒中也能用空格切换冻结状态。要恢复原版空格键行为，在 GP-Next 中禁用本模组并重启游戏。
+## 下载与安装
 
-## 实现与兼容性
+[下载最新版本](https://github.com/LeonIdris/PVZ2GE-AdvancedPause/releases/latest)
 
-模组通过 GP-Next 拦截战斗界面的空格按键，调用游戏自带的沙盒时间冻结功能。它不修改游戏可执行文件。更新游戏后，如果空格仍弹出菜单，请检查 JS Modding 和模组是否都已启用，以及其他模组是否占用了空格键。
+按 F9 打开 GP-Next，开启 JS Modding，在模组管理中导入 ZIP 文件并启用。
 
-[查看脚本](AdvancedPause/scripts/main.js) · [查看模组清单](AdvancedPause/pack.json) · [GP-Next 使用指南](https://pvzge.com/guide/mod/gp-next)
+## 兼容性
+
+本模组通过调用游戏自带的时间冻结功能实现暂停，不修改游戏本体文件。
+
+与其他修改空格键功能的模组同时使用时可能发生冲突。
