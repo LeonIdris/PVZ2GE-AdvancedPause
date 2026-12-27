@@ -1,0 +1,9 @@
+{
+  "name": "高级暂停 · 空格",
+  "description": "战斗中按空格冻结时间，再按恢复。Esc 保留原版暂停菜单。沙盒也可用原版 F5。",
+  "uuid": "local.garden.advancedpause",
+  "version": "1.1.0",
+  "packFormatVersion": 1,
+  "apiVersion": 2,
+  "js": {"entry":"scripts/main.js","requiresTrustedExecution":true}
+}
